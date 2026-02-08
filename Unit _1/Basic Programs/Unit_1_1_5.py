@@ -1,0 +1,7 @@
+print("Enter two numbers to find thier difference,summation,product and division--")
+a=float(input("Enter first number:"))
+b=float(input("Enter second number:"))
+print(f"{a} - {b} = {a-b:.2f}")
+print(f"{a} + {b} = {a+b:.2f}")
+print(f"{a} x {b} = {a*b:.2f}")
+print(f"{a} / {b} = {a/b:.2f}")
